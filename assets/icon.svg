@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>chiton</title>
+  <!-- The logo.svg plates as two rows of four on a square tile, for the plugin icon.
+       icon.png is this file rendered at 512x512. -->
+  <rect x="1" y="1" width="510" height="510" rx="104" fill="#0B0F0D" stroke="#26332D" stroke-width="2"/>
+  <path fill="#3DDC84" d="M69 80h44v22h-44zM91 102h44v22h-44zM113 124h44v22h-44zM135 146h44v22h-44zM113 168h44v22h-44zM91 190h44v22h-44zM69 212h44v22h-44z"/>
+  <path fill="#59D67D" d="M157 80h44v22h-44zM179 102h44v22h-44zM201 124h44v22h-44zM223 146h44v22h-44zM201 168h44v22h-44zM179 190h44v22h-44zM157 212h44v22h-44z"/>
+  <path fill="#74D176" d="M245 80h44v22h-44zM267 102h44v22h-44zM289 124h44v22h-44zM311 146h44v22h-44zM289 168h44v22h-44zM267 190h44v22h-44zM245 212h44v22h-44z"/>
+  <path fill="#90CB6F" d="M333 80h44v22h-44zM355 102h44v22h-44zM377 124h44v22h-44zM399 146h44v22h-44zM377 168h44v22h-44zM355 190h44v22h-44zM333 212h44v22h-44z"/>
+  <path fill="#ACC569" d="M69 278h44v22h-44zM91 300h44v22h-44zM113 322h44v22h-44zM135 344h44v22h-44zM113 366h44v22h-44zM91 388h44v22h-44zM69 410h44v22h-44z"/>
+  <path fill="#C8BF62" d="M157 278h44v22h-44zM179 300h44v22h-44zM201 322h44v22h-44zM223 344h44v22h-44zM201 366h44v22h-44zM179 388h44v22h-44zM157 410h44v22h-44z"/>
+  <path fill="#E3BA5B" d="M245 278h44v22h-44zM267 300h44v22h-44zM289 322h44v22h-44zM311 344h44v22h-44zM289 366h44v22h-44zM267 388h44v22h-44zM245 410h44v22h-44z"/>
+  <path fill="#FFB454" d="M333 278h44v22h-44zM355 300h44v22h-44zM377 322h44v22h-44zM399 344h44v22h-44zM377 366h44v22h-44zM355 388h44v22h-44zM333 410h44v22h-44z"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 608 192" width="608" height="192">
+  <title>chiton</title>
+  <!-- Eight nested prompt chevrons, one per chiton shell plate, green to amber, on a terminal-dark
+       tile. Each chevron is seven 32x16 steps on a 16px grid; chevrons sit 64 apart. -->
+  <rect x="1" y="1" width="606" height="190" rx="20" fill="#0B0F0D" stroke="#26332D" stroke-width="2"/>
+  <path fill="#3DDC84" d="M40 40h32v16h-32zM56 56h32v16h-32zM72 72h32v16h-32zM88 88h32v16h-32zM72 104h32v16h-32zM56 120h32v16h-32zM40 136h32v16h-32z"/>
+  <path fill="#59D67D" d="M104 40h32v16h-32zM120 56h32v16h-32zM136 72h32v16h-32zM152 88h32v16h-32zM136 104h32v16h-32zM120 120h32v16h-32zM104 136h32v16h-32z"/>
+  <path fill="#74D176" d="M168 40h32v16h-32zM184 56h32v16h-32zM200 72h32v16h-32zM216 88h32v16h-32zM200 104h32v16h-32zM184 120h32v16h-32zM168 136h32v16h-32z"/>
+  <path fill="#90CB6F" d="M232 40h32v16h-32zM248 56h32v16h-32zM264 72h32v16h-32zM280 88h32v16h-32zM264 104h32v16h-32zM248 120h32v16h-32zM232 136h32v16h-32z"/>
+  <path fill="#ACC569" d="M296 40h32v16h-32zM312 56h32v16h-32zM328 72h32v16h-32zM344 88h32v16h-32zM328 104h32v16h-32zM312 120h32v16h-32zM296 136h32v16h-32z"/>
+  <path fill="#C8BF62" d="M360 40h32v16h-32zM376 56h32v16h-32zM392 72h32v16h-32zM408 88h32v16h-32zM392 104h32v16h-32zM376 120h32v16h-32zM360 136h32v16h-32z"/>
+  <path fill="#E3BA5B" d="M424 40h32v16h-32zM440 56h32v16h-32zM456 72h32v16h-32zM472 88h32v16h-32zM456 104h32v16h-32zM440 120h32v16h-32zM424 136h32v16h-32z"/>
+  <path fill="#FFB454" d="M488 40h32v16h-32zM504 56h32v16h-32zM520 72h32v16h-32zM536 88h32v16h-32zM520 104h32v16h-32zM504 120h32v16h-32zM488 136h32v16h-32z"/>
+</svg>
